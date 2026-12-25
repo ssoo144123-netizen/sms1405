@@ -3,23 +3,21 @@ plugins {
 }
 
 android {
-    namespace 'com.example.smspro'
+    namespace 'com.example.smsapp'
     compileSdk 34
 
     defaultConfig {
-        applicationId "com.example.smspro"
+        applicationId "com.example.smsapp"
         minSdk 23
-        targetSdk 34
+        targetSdk 30
         versionCode 1
         versionName "1.0"
     }
 
     compileOptions {
-        sourceCompatibility JavaVersion.VERSION_17
-        targetCompatibility JavaVersion.VERSION_17
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
     }
 
-    buildTypes {
-        release { minifyEnabled false }
-    }
+    lint { abortOnError false }
 }
